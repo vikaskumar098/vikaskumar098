@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="148" viewBox="0 0 1200 148" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AWS Cloud Services: AWS, EC2, S3, ECR, ECS, Fargate, ALB, IAM, Lambda">
+  <defs>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#070C18"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="4" y="4" width="1192" height="140" rx="16" fill="#060A16" stroke="#1E293B" stroke-width="1"/>
+  <!-- Header row -->
+  <g transform="translate(26, 28)">
+    <path d="M6 12 C3.5 12 1.8 10.4 1.8 8.4 C1.8 6.6 3.1 5.1 4.9 4.8 C5.4 1.8 8 -0.2 11.1 -0.2 C14.1 -0.2 16.6 1.7 17.2 4.5 C19.5 4.5 21.4 6.2 21.4 8.4 C21.4 10.4 19.7 12 17.4 12 Z" stroke="#FF9900" stroke-width="1.5" fill="#FF9900" fill-opacity="0.14"/>
+    <text x="32" y="10" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#FDBA74">AMAZON WEB SERVICES  •  CLOUD PLATFORM &amp; CORE SERVICES</text>
+    <circle cx="1138" cy="6" r="3.5" fill="#FF9900">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- 9 Equal Cloud Tiles (116px wide, 12px gap, starts x=26) -->
+  <!-- Tile 1: AWS -->
+  <g transform="translate(26, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#FF9900" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#FF9900"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="800" fill="#FF9900">AWS</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Cloud Core</text>
+  </g>
+  <!-- Tile 2: EC2 -->
+  <g transform="translate(154, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#F97316"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">EC2</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Compute</text>
+  </g>
+  <!-- Tile 3: S3 -->
+  <g transform="translate(282, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#10B981"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">S3</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Object Store</text>
+  </g>
+  <!-- Tile 4: ECR -->
+  <g transform="translate(410, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#00E5FF"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">ECR</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Image Repo</text>
+  </g>
+  <!-- Tile 5: ECS -->
+  <g transform="translate(538, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#3B82F6"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">ECS</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Containers</text>
+  </g>
+  <!-- Tile 6: Fargate -->
+  <g transform="translate(666, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#8B5CF6"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Fargate</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Serverless</text>
+  </g>
+  <!-- Tile 7: ALB -->
+  <g transform="translate(794, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#6366F1"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">ALB</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Load Balance</text>
+  </g>
+  <!-- Tile 8: IAM -->
+  <g transform="translate(922, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#EF4444"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">IAM</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Security</text>
+  </g>
+  <!-- Tile 9: Lambda -->
+  <g transform="translate(1050, 54)">
+    <rect width="116" height="72" rx="11" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <rect x="14" y="0" width="88" height="2" rx="1" fill="#F59E0B"/>
+    <text x="58" y="34" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Lambda</text>
+    <text x="58" y="54" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">Functions</text>
+  </g>
+</svg>

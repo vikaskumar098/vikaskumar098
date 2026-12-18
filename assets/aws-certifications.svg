@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="248" viewBox="0 0 1200 248" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AWS Certifications (4x): Cloud Practitioner, Solutions Architect - Associate, Developer - Associate, AI Practitioner">
+  <defs>
+    <linearGradient id="certBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#070C18"/>
+    </linearGradient>
+    <linearGradient id="barFound" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="barAssoc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF9900"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="barAI" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="c1"><rect x="0" y="0" width="282" height="228" rx="16"/></clipPath>
+    <clipPath id="c2"><rect x="0" y="0" width="282" height="228" rx="16"/></clipPath>
+    <clipPath id="c3"><rect x="0" y="0" width="282" height="228" rx="16"/></clipPath>
+    <clipPath id="c4"><rect x="0" y="0" width="282" height="228" rx="16"/></clipPath>
+    <style>
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- CARD 1: Cloud Practitioner -->
+  <g transform="translate(8, 10)">
+    <g clip-path="url(#c1)">
+      <rect width="282" height="228" rx="16" fill="url(#certBg)"/>
+      <rect x="-120" y="0" width="120" height="228" fill="url(#sheen)">
+        <animate attributeName="x" values="-120;420" dur="5.8s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="282" height="4" fill="url(#barFound)"/>
+
+      <!-- AWS Cloud Emblem -->
+      <g transform="translate(22, 26)">
+        <rect width="54" height="54" rx="13" fill="#0B1930" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M18 32.5 C15 32.5 13 30.6 13 28.2 C13 26.1 14.5 24.4 16.5 24 C17.1 20.5 20.1 18 23.8 18 C27.4 18 30.4 20.3 31.1 23.6 C31.4 23.5 31.8 23.5 32.1 23.5 C34.8 23.5 37 25.6 37 28.2 C37 30.6 35 32.5 32.3 32.5 Z" stroke="#00E5FF" stroke-width="1.6" fill="#00E5FF" fill-opacity="0.1"/>
+        <path d="M17 37.5 Q27 42.5 37 37.2" stroke="#FF9900" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M34.8 36 L37.4 37 L36.1 39.4" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+
+      <!-- Level pill -->
+      <rect x="150" y="34" width="110" height="24" rx="12" fill="#082F49" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="205" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#7DD3FC">FOUNDATIONAL</text>
+
+      <!-- Cert Title -->
+      <text x="22" y="114" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#FF9900">AMAZON WEB SERVICES</text>
+      <text x="22" y="140" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">AWS Certified</text>
+      <text x="22" y="164" class="sans" font-size="18.5" font-weight="700" fill="#E0F7FF">Cloud Practitioner</text>
+
+      <!-- Bottom status line -->
+      <line x1="22" y1="186" x2="260" y2="186" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="28" cy="206" r="3.5" fill="#10B981" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="210" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#6EE7B7">CERTIFIED</text>
+      <text x="260" y="210" text-anchor="end" class="mono" font-size="10" fill="#64748B">01 / 04</text>
+    </g>
+    <rect x="0.5" y="0.5" width="281" height="227" rx="16" stroke="#1E293B" stroke-width="1"/>
+  </g>
+
+  <!-- CARD 2: Solutions Architect - Associate -->
+  <g transform="translate(309, 10)">
+    <g clip-path="url(#c2)">
+      <rect width="282" height="228" rx="16" fill="url(#certBg)"/>
+      <rect x="-120" y="0" width="120" height="228" fill="url(#sheen)">
+        <animate attributeName="x" values="-120;420" dur="5.8s" begin="1.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="282" height="4" fill="url(#barAssoc)"/>
+
+      <!-- AWS Architecture Emblem -->
+      <g transform="translate(22, 26)">
+        <rect width="54" height="54" rx="13" fill="#1F160A" stroke="#FF9900" stroke-opacity="0.45" stroke-width="1"/>
+        <polygon points="27,13 40,20.5 40,34.5 27,42 14,34.5 14,20.5" stroke="#FF9900" stroke-width="1.6" fill="#FF9900" fill-opacity="0.1"/>
+        <path d="M14 20.5 L27 28 L40 20.5 M27 28 L27 42" stroke="#FDBA74" stroke-width="1.4"/>
+      </g>
+
+      <!-- Level pill -->
+      <rect x="164" y="34" width="96" height="24" rx="12" fill="#2A1806" stroke="#FF9900" stroke-opacity="0.48" stroke-width="1"/>
+      <text x="212" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#FDBA74">ASSOCIATE</text>
+
+      <!-- Cert Title -->
+      <text x="22" y="114" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#FF9900">AMAZON WEB SERVICES</text>
+      <text x="22" y="140" class="sans" font-size="18.5" font-weight="700" fill="#F8FAFC">Solutions Architect</text>
+      <text x="22" y="164" class="sans" font-size="16" font-weight="600" fill="#FDE68A">— Associate</text>
+
+      <!-- Bottom status line -->
+      <line x1="22" y1="186" x2="260" y2="186" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="28" cy="206" r="3.5" fill="#10B981" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="210" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#6EE7B7">CERTIFIED</text>
+      <text x="260" y="210" text-anchor="end" class="mono" font-size="10" fill="#64748B">02 / 04</text>
+    </g>
+    <rect x="0.5" y="0.5" width="281" height="227" rx="16" stroke="#1E293B" stroke-width="1"/>
+  </g>
+
+  <!-- CARD 3: Developer - Associate -->
+  <g transform="translate(610, 10)">
+    <g clip-path="url(#c3)">
+      <rect width="282" height="228" rx="16" fill="url(#certBg)"/>
+      <rect x="-120" y="0" width="120" height="228" fill="url(#sheen)">
+        <animate attributeName="x" values="-120;420" dur="5.8s" begin="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="282" height="4" fill="url(#barAssoc)"/>
+
+      <!-- AWS Developer Code Emblem -->
+      <g transform="translate(22, 26)">
+        <rect width="54" height="54" rx="13" fill="#191331" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/>
+        <path d="M21 19 L13 27 L21 35" stroke="#00E5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M33 19 L41 27 L33 35" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="29.5" y1="16.5" x2="24.5" y2="37.5" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+
+      <!-- Level pill -->
+      <rect x="164" y="34" width="96" height="24" rx="12" fill="#2A1806" stroke="#FF9900" stroke-opacity="0.48" stroke-width="1"/>
+      <text x="212" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#FDBA74">ASSOCIATE</text>
+
+      <!-- Cert Title -->
+      <text x="22" y="114" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#FF9900">AMAZON WEB SERVICES</text>
+      <text x="22" y="140" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">AWS Certified</text>
+      <text x="22" y="164" class="sans" font-size="17" font-weight="600" fill="#DDD6FE">Developer — Associate</text>
+
+      <!-- Bottom status line -->
+      <line x1="22" y1="186" x2="260" y2="186" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="28" cy="206" r="3.5" fill="#10B981" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="210" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#6EE7B7">CERTIFIED</text>
+      <text x="260" y="210" text-anchor="end" class="mono" font-size="10" fill="#64748B">03 / 04</text>
+    </g>
+    <rect x="0.5" y="0.5" width="281" height="227" rx="16" stroke="#1E293B" stroke-width="1"/>
+  </g>
+
+  <!-- CARD 4: AI Practitioner -->
+  <g transform="translate(911, 10)">
+    <g clip-path="url(#c4)">
+      <rect width="281" height="228" rx="16" fill="url(#certBg)"/>
+      <rect x="-120" y="0" width="120" height="228" fill="url(#sheen)">
+        <animate attributeName="x" values="-120;420" dur="5.8s" begin="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="281" height="4" fill="url(#barAI)"/>
+
+      <!-- AWS AI Sparkle Emblem -->
+      <g transform="translate(22, 26)">
+        <rect width="54" height="54" rx="13" fill="#121433" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+        <path d="M27 12 L30.2 22.8 L41 26 L30.2 29.2 L27 40 L23.8 29.2 L13 26 L23.8 22.8 Z" stroke="#A855F7" stroke-width="1.5" fill="#A855F7" fill-opacity="0.18"/>
+        <circle cx="38" cy="15" r="2.2" fill="#00E5FF"/>
+        <circle cx="15.5" cy="36.5" r="1.8" fill="#3B82F6"/>
+      </g>
+
+      <!-- Level pill -->
+      <rect x="149" y="34" width="110" height="24" rx="12" fill="#082F49" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="204" y="50" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#7DD3FC">FOUNDATIONAL</text>
+
+      <!-- Cert Title -->
+      <text x="22" y="114" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#FF9900">AMAZON WEB SERVICES</text>
+      <text x="22" y="140" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">AWS Certified</text>
+      <text x="22" y="164" class="sans" font-size="18.5" font-weight="700" fill="#E9D5FF">AI Practitioner</text>
+
+      <!-- Bottom status line -->
+      <line x1="22" y1="186" x2="259" y2="186" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="28" cy="206" r="3.5" fill="#10B981" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="40" y="210" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#6EE7B7">CERTIFIED</text>
+      <text x="259" y="210" text-anchor="end" class="mono" font-size="10" fill="#64748B">04 / 04</text>
+    </g>
+    <rect x="0.5" y="0.5" width="280" height="227" rx="16" stroke="#1E293B" stroke-width="1"/>
+  </g>
+</svg>

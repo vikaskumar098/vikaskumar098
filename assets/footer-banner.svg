@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="190" viewBox="0 0 1200 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Turning Ideas Into Scalable Cloud Systems — Vikas Kumar">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#080F24"/>
+      <stop offset="100%" stop-color="#0A071C"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.40"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="tagGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="topRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="1198" height="188" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="190" fill="url(#fBg)"/>
+
+    <!-- Top glowing horizon rail -->
+    <rect x="-320" y="0" width="320" height="2" fill="url(#topRail)">
+      <animate attributeName="x" values="-320;1200" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Animated ambient waves -->
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,126 C240,94 420,152 680,120 C900,92 1040,144 1200,118 L1200,190 L0,190 Z;
+                M0,114 C220,148 460,92 700,128 C940,156 1080,96 1200,126 L1200,190 L0,190 Z;
+                M0,126 C240,94 420,152 680,120 C900,92 1040,144 1200,118 L1200,190 L0,190 Z"/>
+    </path>
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,144 C260,118 460,164 720,136 C960,112 1090,156 1200,138 L1200,190 L0,190 Z;
+                M0,136 C280,162 500,114 760,142 C980,164 1090,120 1200,146 L1200,190 L0,190 Z;
+                M0,144 C260,118 460,164 720,136 C960,112 1090,156 1200,138 L1200,190 L0,190 Z"/>
+    </path>
+
+    <!-- Subtle starfield particles -->
+    <circle cx="140" cy="48" r="1.4" fill="#00E5FF"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="310" cy="34" r="1.2" fill="#A78BFA"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.0s" repeatCount="indefinite"/></circle>
+    <circle cx="890" cy="40" r="1.4" fill="#3B82F6"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1068" cy="54" r="1.5" fill="#00E5FF"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.3s" repeatCount="indefinite"/></circle>
+
+    <!-- Centered typography -->
+    <text x="600" y="64" text-anchor="middle" class="sans" font-size="25" font-weight="800" letter-spacing="0.4" fill="url(#tagGrad)">Turning Ideas Into Scalable Cloud Systems</text>
+    <text x="600" y="96" text-anchor="middle" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="#94A3B8">BUILD  →  CONTAINERIZE  →  DEPLOY  →  SCALE  →  AUTOMATE</text>
+
+    <!-- Status footer pill -->
+    <g transform="translate(458, 122)">
+      <rect width="284" height="28" rx="14" fill="#090F1E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="14" r="3.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="150" y="18" text-anchor="middle" class="mono" font-size="10" letter-spacing="1" fill="#CBD5E1">VIKAS KUMAR  •  OPEN TO COLLABORATION</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="188" rx="18" stroke="#1E293B" stroke-width="1"/>
+</svg>

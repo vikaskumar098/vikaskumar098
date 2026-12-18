@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vikas Kumar — Cloud &amp; DevOps Engineer, AWS Certified (4x), Full Stack Developer">
+  <defs>
+    <!-- Deep obsidian-navy backdrop -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040712"/>
+      <stop offset="48%" stop-color="#070D1F"/>
+      <stop offset="100%" stop-color="#09071A"/>
+    </linearGradient>
+
+    <!-- Aurora mesh glows -->
+    <radialGradient id="auroraCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#00B8D9" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.26"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Title shimmering gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="45%" stop-color="#E0F7FF"/>
+      <stop offset="72%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <!-- Animated border & rail gradient -->
+    <linearGradient id="accentRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00E5FF"/>
+      <stop offset="62%" stop-color="#3B82F6"/>
+      <stop offset="85%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Outer frame subtle gradient -->
+    <linearGradient id="frameBorder" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.50"/>
+    </linearGradient>
+
+    <!-- Engineering grid pattern -->
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <!-- Subtle glow filter -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="1198" height="358" rx="18"/>
+    </clipPath>
+
+    <!-- HUD panel fill -->
+    <linearGradient id="hudBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#070B18" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <!-- Node connector gradient -->
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <!-- Subtle fade-mask for grid -->
+    <radialGradient id="gridMaskGrad" cx="55%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect x="0" y="0" width="1200" height="360" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <style>
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .flow-dash {
+        stroke-dasharray: 6 6;
+        animation: dashMove 1.8s linear infinite;
+      }
+      @keyframes dashMove {
+        to { stroke-dashoffset: -24; }
+      }
+      .pulse-dot {
+        animation: pulseGlow 2.2s ease-in-out infinite;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.88); }
+      }
+      .orbit-1 {
+        animation: drift1 9s ease-in-out infinite;
+      }
+      .orbit-2 {
+        animation: drift2 11s ease-in-out infinite;
+      }
+      @keyframes drift1 {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(26px, -18px); }
+      }
+      @keyframes drift2 {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-24px, 16px); }
+      }
+      .beam {
+        animation: scanBeam 5.5s ease-in-out infinite;
+      }
+      @keyframes scanBeam {
+        0% { transform: translateX(-420px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(1240px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base canvas -->
+    <rect width="1200" height="360" fill="url(#bgGrad)"/>
+
+    <!-- Drifting aurora blobs -->
+    <g class="orbit-1">
+      <ellipse cx="260" cy="70" rx="360" ry="220" fill="url(#auroraCyan)"/>
+    </g>
+    <g class="orbit-2">
+      <ellipse cx="980" cy="285" rx="390" ry="230" fill="url(#auroraPurple)"/>
+    </g>
+    <ellipse cx="640" cy="30" rx="300" ry="180" fill="url(#auroraBlue)"/>
+
+    <!-- Masked grid -->
+    <rect width="1200" height="360" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <!-- Subtle decorative constellation particles -->
+    <g opacity="0.55">
+      <circle cx="92" cy="52" r="1.5" fill="#00E5FF">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="490" cy="64" r="1.4" fill="#A78BFA">
+        <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="676" cy="96" r="1.6" fill="#3B82F6">
+        <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="612" cy="296" r="1.5" fill="#00E5FF">
+        <animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="144" cy="308" r="1.3" fill="#8B5CF6">
+        <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1148" cy="48" r="1.5" fill="#00E5FF">
+        <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Top status badge row -->
+    <g transform="translate(64, 52)">
+      <rect x="0" y="0" width="270" height="30" rx="15" fill="#0B1224" fill-opacity="0.88" stroke="#00E5FF" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#10B981" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#CBD5E1">CLOUD &amp; DEVOPS  •  INDORE, INDIA</text>
+    </g>
+
+    <!-- Eyebrow label -->
+    <g transform="translate(64, 118)">
+      <rect x="0" y="-10" width="24" height="2" rx="1" fill="#00E5FF"/>
+      <text x="34" y="-5" class="mono" font-size="12" font-weight="500" letter-spacing="2.4" fill="#00E5FF">PORTFOLIO // V3.0</text>
+    </g>
+
+    <!-- Main Hero Name -->
+    <text x="64" y="190" class="sans" font-size="70" font-weight="800" letter-spacing="1.5" fill="url(#titleGrad)">VIKAS KUMAR</text>
+
+    <!-- Primary positioning subtitle -->
+    <text x="66" y="230" class="sans" font-size="18.5" font-weight="500" fill="#CBD5E1" letter-spacing="0.3">
+      Cloud &amp; DevOps Engineer <tspan fill="#00E5FF" font-weight="700"> | </tspan> AWS Certified (4x) <tspan fill="#8B5CF6" font-weight="700"> | </tspan> Full Stack Developer
+    </text>
+
+    <!-- Short sharp engineering tagline -->
+    <text x="66" y="264" class="mono" font-size="12.5" fill="#94A3B8" letter-spacing="0.6">
+      &gt;_ Designing, containerizing &amp; deploying resilient cloud-native systems on AWS.
+    </text>
+
+    <!-- Subtle metadata chips -->
+    <g transform="translate(64, 290)">
+      <rect x="0" y="0" width="126" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3.5" fill="#FF9900"/>
+      <text x="27" y="18" class="mono" font-size="10.5" fill="#E2E8F0">AWS 4x Cert</text>
+
+      <rect x="138" y="0" width="118" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="154" cy="14" r="3.5" fill="#00E5FF"/>
+      <text x="165" y="18" class="mono" font-size="10.5" fill="#E2E8F0">ECS Fargate</text>
+
+      <rect x="268" y="0" width="102" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="284" cy="14" r="3.5" fill="#3B82F6"/>
+      <text x="295" y="18" class="mono" font-size="10.5" fill="#E2E8F0">Docker</text>
+
+      <rect x="382" y="0" width="136" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="398" cy="14" r="3.5" fill="#A855F7"/>
+      <text x="409" y="18" class="mono" font-size="10.5" fill="#E2E8F0">DOSC President</text>
+    </g>
+
+    <!-- Right-side Holographic Cloud Topology HUD -->
+    <g transform="translate(744, 52)">
+      <rect x="0" y="0" width="396" height="256" rx="14" fill="url(#hudBg)" stroke="#1E293B" stroke-width="1"/>
+      <!-- HUD top bar -->
+      <rect x="0" y="0" width="396" height="34" rx="14" fill="#0F172A" fill-opacity="0.7"/>
+      <rect x="0" y="20" width="396" height="14" fill="#0F172A" fill-opacity="0.7"/>
+      <line x1="0" y1="34" x2="396" y2="34" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="17" r="4" fill="#EF4444" fill-opacity="0.85"/>
+      <circle cx="32" cy="17" r="4" fill="#F59E0B" fill-opacity="0.85"/>
+      <circle cx="46" cy="17" r="4" fill="#10B981" fill-opacity="0.85"/>
+      <text x="64" y="21" class="mono" font-size="10" letter-spacing="1.2" fill="#94A3B8">cloud-topology // codesync-cloud</text>
+      <circle cx="366" cy="17" r="3.5" fill="#00E5FF" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Subtle inner HUD grid -->
+      <g stroke="#1E293B" stroke-opacity="0.45" stroke-width="0.7">
+        <line x1="16" y1="84" x2="380" y2="84"/>
+        <line x1="16" y1="180" x2="380" y2="180"/>
+        <line x1="198" y1="48" x2="198" y2="216"/>
+      </g>
+
+      <!-- Connector lines inside HUD (relative to HUD origin) -->
+      <path d="M 108 80 L 160 80" stroke="url(#flowLine)" stroke-width="1.6" class="flow-dash"/>
+      <path d="M 238 80 L 288 80" stroke="url(#flowLine)" stroke-width="1.6" class="flow-dash"/>
+      <path d="M 334 106 L 334 152" stroke="url(#flowLine)" stroke-width="1.6" class="flow-dash"/>
+      <path d="M 288 180 L 238 180" stroke="url(#flowLine)" stroke-width="1.6" class="flow-dash"/>
+      <path d="M 160 180 L 108 180" stroke="url(#flowLine)" stroke-width="1.6" class="flow-dash"/>
+
+      <!-- Node 1: Git -->
+      <g transform="translate(24, 54)">
+        <rect width="84" height="52" rx="9" fill="#0B132B" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.1"/>
+        <circle cx="14" cy="14" r="3" fill="#00E5FF"/>
+        <text x="23" y="18" class="mono" font-size="8.5" fill="#64748B">01</text>
+        <text x="42" y="34" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F8FAFC">CODE</text>
+        <text x="42" y="45" text-anchor="middle" class="mono" font-size="8" fill="#00E5FF">React + Yjs</text>
+      </g>
+
+      <!-- Node 2: Docker -->
+      <g transform="translate(158, 54)">
+        <rect width="82" height="52" rx="9" fill="#0B132B" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="14" cy="14" r="3" fill="#3B82F6"/>
+        <text x="23" y="18" class="mono" font-size="8.5" fill="#64748B">02</text>
+        <text x="41" y="34" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F8FAFC">DOCKER</text>
+        <text x="41" y="45" text-anchor="middle" class="mono" font-size="8" fill="#60A5FA">node:20</text>
+      </g>
+
+      <!-- Node 3: ECR -->
+      <g transform="translate(288, 54)">
+        <rect width="88" height="52" rx="9" fill="#0B132B" stroke="#FF9900" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="14" cy="14" r="3" fill="#FF9900"/>
+        <text x="23" y="18" class="mono" font-size="8.5" fill="#64748B">03</text>
+        <text x="44" y="34" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F8FAFC">AWS ECR</text>
+        <text x="44" y="45" text-anchor="middle" class="mono" font-size="8" fill="#FDBA74">Registry</text>
+      </g>
+
+      <!-- Node 4: ECS Fargate -->
+      <g transform="translate(288, 152)">
+        <rect width="88" height="52" rx="9" fill="#0B132B" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1.1"/>
+        <circle cx="14" cy="14" r="3" fill="#A855F7"/>
+        <text x="23" y="18" class="mono" font-size="8.5" fill="#64748B">04</text>
+        <text x="44" y="34" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#F8FAFC">FARGATE</text>
+        <text x="44" y="45" text-anchor="middle" class="mono" font-size="8" fill="#C4B5FD">AWS ECS</text>
+      </g>
+
+      <!-- Node 5: ALB -->
+      <g transform="translate(158, 152)">
+        <rect width="82" height="52" rx="9" fill="#0B132B" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="14" cy="14" r="3" fill="#00E5FF"/>
+        <text x="23" y="18" class="mono" font-size="8.5" fill="#64748B">05</text>
+        <text x="41" y="34" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F8FAFC">AWS ALB</text>
+        <text x="41" y="45" text-anchor="middle" class="mono" font-size="8" fill="#7DD3FC">Routing</text>
+      </g>
+
+      <!-- Node 6: Users -->
+      <g transform="translate(24, 152)">
+        <rect width="84" height="52" rx="9" fill="#0B132B" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="14" cy="14" r="3" fill="#10B981">
+          <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="23" y="18" class="mono" font-size="8.5" fill="#64748B">06</text>
+        <text x="42" y="34" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F8FAFC">CLIENTS</text>
+        <text x="42" y="45" text-anchor="middle" class="mono" font-size="8" fill="#6EE7B7">WebSocket</text>
+      </g>
+
+      <!-- Animated traveling glowing packets -->
+      <circle r="3.2" fill="#00E5FF" filter="url(#glow)">
+        <animateMotion dur="5.2s" repeatCount="indefinite" path="M 108 80 L 158 80 L 240 80 L 288 80 L 334 106 L 334 152 L 288 180 L 240 180 L 158 180 L 108 180"/>
+      </circle>
+      <circle r="2.6" fill="#A855F7" filter="url(#glow)">
+        <animateMotion dur="5.2s" begin="2.6s" repeatCount="indefinite" path="M 108 80 L 158 80 L 240 80 L 288 80 L 334 106 L 334 152 L 288 180 L 240 180 L 158 180 L 108 180"/>
+      </circle>
+
+      <!-- HUD bottom telemetry footer -->
+      <line x1="16" y1="222" x2="380" y2="222" stroke="#1E293B" stroke-width="1"/>
+      <text x="24" y="242" class="mono" font-size="9.5" fill="#64748B">REGION: <tspan fill="#CBD5E1">ap-northeast-1</tspan></text>
+      <text x="206" y="242" class="mono" font-size="9.5" fill="#64748B">PIPELINE: <tspan fill="#10B981">CONTAINERIZED</tspan></text>
+    </g>
+
+    <!-- Bottom glowing scanline rail -->
+    <rect x="0" y="357" width="1200" height="2.5" fill="#1E293B"/>
+    <rect x="0" y="357" width="420" height="2.5" fill="url(#accentRail)" class="beam"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="358" rx="18" stroke="url(#frameBorder)" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="14" viewBox="0 0 1200 14" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="divRail" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00E5FF" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.58"/>
+      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divClip">
+      <rect x="0" y="0" width="1200" height="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#divClip)">
+    <line x1="0" y1="7" x2="1200" y2="7" stroke="url(#divRail)" stroke-width="1"/>
+    <rect x="-260" y="6" width="260" height="2" rx="1" fill="url(#divPulse)">
+      <animate attributeName="x" values="-260;1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="596" y="3" width="8" height="8" rx="1.5" transform="rotate(45 600 7)" fill="#070B14" stroke="#00E5FF" stroke-width="1.2">
+      <animate attributeName="stroke" values="#00E5FF;#8B5CF6;#00E5FF" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
